@@ -1,0 +1,27 @@
+{
+  "eslint.enable": true,
+  "eslint.run": "onType",
+  "eslint.useFlatConfig": true,
+  
+  // ВАЖНО: Эти настройки ВКЛЮЧАЮТ подчеркивание
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  
+  "eslint.validate": ["javascript"],
+  "eslint.lintTask.enable": true,
+  
+  // Новые важные настройки
+  "eslint.codeActionsOnSave.mode": "problems",
+  "eslint.problems.shortenToSingleLine": false,
+  "eslint.alwaysShowStatus": true,
+  
+  "files.eol": "\n",
+  "files.autoSave": "afterDelay"
+}
